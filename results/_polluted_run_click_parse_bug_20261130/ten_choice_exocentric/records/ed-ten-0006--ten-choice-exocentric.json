@@ -1,0 +1,42 @@
+{
+  "record_status": "error",
+  "suite_id": "learn_from_move",
+  "pair_id": "ed-ten-0006",
+  "family": "ten_choice",
+  "variant": "ten_choice_third_person",
+  "exploration_level": "L1",
+  "episode_id": "ed-ten-0006--ten-choice-exocentric",
+  "case_seed": 2026082005,
+  "split": null,
+  "checkpoint_path": "api",
+  "checkpoint_step": 0,
+  "success": false,
+  "terminal_reason": "step_error",
+  "scoring_policy": "first_real_release_attempt_success_only_no_correction",
+  "strict_first_release": true,
+  "max_turns": 12,
+  "executed_turns": 11,
+  "vlm_calls": 12,
+  "semantic_interactions": 11,
+  "allowed_action_kinds": [
+    "move_to",
+    "mouse_down",
+    "mouse_up",
+    "left_click",
+    "drag",
+    "click"
+  ],
+  "thinking_mode": "with-think",
+  "prompt_contract": "exploration_depth_six_action_latest3_images_all_exact_think_action_responses_integer_coordinates_v2",
+  "response_contract": "concise_visible_think_tag_then_exact_integer_action_v2",
+  "history_strategy": "latest_3_observation_images_and_all_exact_assistant_responses",
+  "enable_thinking": true,
+  "trace_path": "/home/wzy/D/guiAgent/reproduce/learnFromMove/results/baseline_deepseek-v4.1-flash_20261130_130921/ten_choice_exocentric/cases/ed-ten-0006--ten-choice-exocentric/trace.jsonl",
+  "audit_path": "/home/wzy/D/guiAgent/reproduce/learnFromMove/results/baseline_deepseek-v4.1-flash_20261130_130921/ten_choice_exocentric/cases/ed-ten-0006--ten-choice-exocentric/audit.jsonl",
+  "infra_error": {
+    "type": "ValueError",
+    "message": "Unsupported primitive action click"
+  },
+  "model_protocol_error": null,
+  "latency_s": 131.79090038593858
+}

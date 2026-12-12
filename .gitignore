@@ -1,0 +1,22 @@
+# ---- 密钥（绝不提交） ----
+experiment/.env
+*.env
+!.env.example
+
+# ---- 上游代码（在本仓库 README 中单独说明获取方式，需另行 clone 到 repo/） ----
+/repo/
+
+# ---- Python 运行产物 ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- 实验原始落盘中的大文件（截图 PNG、每次 API 调用全记录） ----
+# 只保留 records/*.json、summary.json、progress.log、analysis/ 等小体积结果
+results/**/cases/
+
+# ---- uv / 系统杂项 ----
+.uv-cache/
+.DS_Store

@@ -1,0 +1,42 @@
+{
+  "record_status": "complete",
+  "suite_id": "learn_from_move",
+  "pair_id": "ed-drag-0010",
+  "family": "drag",
+  "variant": "drag_third_person",
+  "exploration_level": "L0",
+  "episode_id": "ed-drag-0010--drag-exocentric",
+  "case_seed": 2026084009,
+  "split": "iid",
+  "checkpoint_path": "api",
+  "checkpoint_step": 0,
+  "success": false,
+  "terminal_reason": "model_protocol_error",
+  "scoring_policy": "first_real_release_attempt_success_only_no_correction",
+  "strict_first_release": true,
+  "max_turns": 12,
+  "executed_turns": 7,
+  "vlm_calls": 8,
+  "semantic_interactions": 2,
+  "allowed_action_kinds": [
+    "move_to",
+    "mouse_down",
+    "mouse_up",
+    "left_click",
+    "drag",
+    "click"
+  ],
+  "thinking_mode": "with-think",
+  "prompt_contract": "exploration_depth_six_action_latest3_images_all_exact_think_action_responses_integer_coordinates_v2",
+  "response_contract": "concise_visible_think_tag_then_exact_integer_action_v2",
+  "history_strategy": "latest_3_observation_images_and_all_exact_assistant_responses",
+  "enable_thinking": true,
+  "trace_path": "/home/wzy/D/guiAgent/reproduce/learnFromMove/results/baseline_deepseek-v4.1-flash_20261130_130921/drag_exocentric/cases/ed-drag-0010--drag-exocentric/trace.jsonl",
+  "audit_path": "/home/wzy/D/guiAgent/reproduce/learnFromMove/results/baseline_deepseek-v4.1-flash_20261130_130921/drag_exocentric/cases/ed-drag-0010--drag-exocentric/audit.jsonl",
+  "infra_error": null,
+  "model_protocol_error": {
+    "type": "ModelActionParseError",
+    "message": "model reply is not valid JSON: '<think>We are in a drag operation: mouse_down was at (789,883) on the green hexagon. The last move_to was to (778,570) approximately. But the screenshot shows the green hexagon has moved to right-middle around (995, 417) in pixel coordinates? Wait, let me parse coordinates carefully.\\n\\nThe screenshot'"
+  },
+  "latency_s": 33.39008975797333
+}

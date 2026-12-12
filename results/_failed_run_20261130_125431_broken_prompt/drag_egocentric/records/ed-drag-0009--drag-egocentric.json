@@ -1,0 +1,42 @@
+{
+  "record_status": "complete",
+  "suite_id": "learn_from_move",
+  "pair_id": "ed-drag-0009",
+  "family": "drag",
+  "variant": "drag_first_person",
+  "exploration_level": "L2",
+  "episode_id": "ed-drag-0009--drag-egocentric",
+  "case_seed": 2026084008,
+  "split": "iid",
+  "checkpoint_path": "api",
+  "checkpoint_step": 0,
+  "success": false,
+  "terminal_reason": "model_protocol_error",
+  "scoring_policy": "first_real_release_attempt_success_only_no_correction",
+  "strict_first_release": true,
+  "max_turns": 12,
+  "executed_turns": 0,
+  "vlm_calls": 1,
+  "semantic_interactions": 0,
+  "allowed_action_kinds": [
+    "move_to",
+    "mouse_down",
+    "mouse_up",
+    "left_click",
+    "drag",
+    "click"
+  ],
+  "thinking_mode": "with-think",
+  "prompt_contract": "exploration_depth_six_action_latest3_images_all_exact_think_action_responses_integer_coordinates_v2",
+  "response_contract": "concise_visible_think_tag_then_exact_integer_action_v2",
+  "history_strategy": "latest_3_observation_images_and_all_exact_assistant_responses",
+  "enable_thinking": true,
+  "trace_path": "/home/wzy/D/guiAgent/reproduce/learnFromMove/results/baseline_deepseek-v4.1-flash_20261130_125431/drag_egocentric/cases/ed-drag-0009--drag-egocentric/trace.jsonl",
+  "audit_path": "/home/wzy/D/guiAgent/reproduce/learnFromMove/results/baseline_deepseek-v4.1-flash_20261130_125431/drag_egocentric/cases/ed-drag-0009--drag-egocentric/audit.jsonl",
+  "infra_error": null,
+  "model_protocol_error": {
+    "type": "ModelActionParseError",
+    "message": "action must be an object, got str"
+  },
+  "latency_s": 3.6527232720982283
+}

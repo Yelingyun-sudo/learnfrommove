@@ -1,0 +1,41 @@
+13:09:21 | ==============================================================================
+13:09:21 | Learn from Move · API-model evaluation
+13:09:21 | model=deepseek-v4.1-flash base_url=https://api.openai-proxy.org/v1 profile=baseline
+13:09:21 | variants=drag,drag,ten,ten,rotation,rotation limit/variant=10 max_turns=12
+13:09:21 | output=/home/wzy/D/guiAgent/reproduce/learnFromMove/results/baseline_deepseek-v4.1-flash_20261130_130921
+13:09:21 | ==============================================================================
+13:09:21 | 
+13:09:21 | >>> variant drag_exocentric — 10 episodes (paper ref: 80.0%)
+13:09:59 | [1/10|1/60] drag_exocentric        ep=ed-drag-0001--drag-exocentric ok=False terminal=model_protocol_error   turns=8  calls=9   38.3s | SR so far 0% (0/1)
+13:10:31 | [2/10|2/60] drag_exocentric        ep=ed-drag-0002--drag-exocentric ok=True  terminal=first_release_success  turns=8  calls=8   31.5s | SR so far 50% (1/2)
+13:10:57 | [3/10|3/60] drag_exocentric        ep=ed-drag-0003--drag-exocentric ok=True  terminal=first_release_success  turns=7  calls=7   26.0s | SR so far 67% (2/3)
+13:11:13 | [4/10|4/60] drag_exocentric        ep=ed-drag-0004--drag-exocentric ok=True  terminal=first_release_success  turns=5  calls=5   16.5s | SR so far 75% (3/4)
+13:11:34 | [5/10|5/60] drag_exocentric        ep=ed-drag-0005--drag-exocentric ok=False terminal=first_release_failure  turns=5  calls=5   20.1s | SR so far 60% (3/5)
+13:11:53 | [6/10|6/60] drag_exocentric        ep=ed-drag-0006--drag-exocentric ok=False terminal=first_release_failure  turns=5  calls=5   19.5s | SR so far 50% (3/6)
+13:12:14 | [7/10|7/60] drag_exocentric        ep=ed-drag-0007--drag-exocentric ok=True  terminal=first_release_success  turns=6  calls=6   20.8s | SR so far 57% (4/7)
+13:12:32 | [8/10|8/60] drag_exocentric        ep=ed-drag-0008--drag-exocentric ok=True  terminal=first_release_success  turns=6  calls=6   18.1s | SR so far 62% (5/8)
+13:12:59 | [9/10|9/60] drag_exocentric        ep=ed-drag-0009--drag-exocentric ok=False terminal=model_protocol_error   turns=5  calls=6   26.5s | SR so far 56% (5/9)
+13:13:32 | [10/10|10/60] drag_exocentric        ep=ed-drag-0010--drag-exocentric ok=False terminal=model_protocol_error   turns=7  calls=8   33.4s | SR so far 50% (5/10)
+13:13:32 |     variant summary: SR=50.0% (paper: 80.0%) reasons={'model_protocol_error': 3, 'first_release_success': 5, 'first_release_failure': 2}
+13:13:32 | 
+13:13:32 | >>> variant drag_egocentric — 10 episodes (paper ref: 0.0%)
+13:13:42 | [1/10|11/60] drag_egocentric        ep=ed-drag-0001--drag-egocentric ok=False terminal=model_protocol_error   turns=0  calls=1    9.7s | SR so far 0% (0/1)
+13:13:48 | [2/10|12/60] drag_egocentric        ep=ed-drag-0002--drag-egocentric ok=False terminal=first_release_failure  turns=2  calls=2    6.0s | SR so far 0% (0/2)
+13:13:57 | [3/10|13/60] drag_egocentric        ep=ed-drag-0003--drag-egocentric ok=False terminal=model_protocol_error   turns=0  calls=1    9.3s | SR so far 0% (0/3)
+13:14:34 | [4/10|14/60] drag_egocentric        ep=ed-drag-0004--drag-egocentric ok=False terminal=model_protocol_error   turns=6  calls=7   37.3s | SR so far 0% (0/4)
+13:15:17 | [5/10|15/60] drag_egocentric        ep=ed-drag-0005--drag-egocentric ok=False terminal=max_turns              turns=12 calls=12  43.0s | SR so far 0% (0/5)
+13:15:53 | [6/10|16/60] drag_egocentric        ep=ed-drag-0006--drag-egocentric ok=True  terminal=first_release_success  turns=10 calls=10  36.0s | SR so far 17% (1/6)
+13:16:42 | [7/10|17/60] drag_egocentric        ep=ed-drag-0007--drag-egocentric ok=False terminal=max_turns              turns=12 calls=12  48.6s | SR so far 14% (1/7)
+13:17:03 | [8/10|18/60] drag_egocentric        ep=ed-drag-0008--drag-egocentric ok=False terminal=model_protocol_error   turns=3  calls=4   20.9s | SR so far 12% (1/8)
+13:17:21 | [9/10|19/60] drag_egocentric        ep=ed-drag-0009--drag-egocentric ok=False terminal=model_protocol_error   turns=2  calls=3   18.6s | SR so far 11% (1/9)
+13:17:45 | [10/10|20/60] drag_egocentric        ep=ed-drag-0010--drag-egocentric ok=False terminal=model_protocol_error   turns=4  calls=5   23.6s | SR so far 10% (1/10)
+13:17:45 |     variant summary: SR=10.0% (paper: 0.0%) reasons={'model_protocol_error': 6, 'first_release_failure': 1, 'max_turns': 2, 'first_release_success': 1}
+13:17:45 | 
+13:17:45 | >>> variant ten_choice_exocentric — 10 episodes (paper ref: 19.3%)
+13:19:14 | [1/10|21/60] ten_choice_exocentric  ep=ed-ten-0001--ten-choice-exocentric ok=False terminal=model_protocol_error   turns=8  calls=9   88.7s | SR so far 0% (0/1)
+13:19:28 | [2/10|22/60] ten_choice_exocentric  ep=ed-ten-0002--ten-choice-exocentric ok=False terminal=step_error             turns=1  calls=2   13.9s | SR so far 0% (0/2)
+13:21:20 | [3/10|23/60] ten_choice_exocentric  ep=ed-ten-0003--ten-choice-exocentric ok=False terminal=max_turns              turns=12 calls=12 112.4s | SR so far 0% (0/3)
+13:23:11 | [4/10|24/60] ten_choice_exocentric  ep=ed-ten-0004--ten-choice-exocentric ok=False terminal=max_turns              turns=12 calls=12 111.1s | SR so far 0% (0/4)
+13:23:25 | [5/10|25/60] ten_choice_exocentric  ep=ed-ten-0005--ten-choice-exocentric ok=False terminal=step_error             turns=1  calls=2   14.3s | SR so far 0% (0/5)
+13:25:37 | [6/10|26/60] ten_choice_exocentric  ep=ed-ten-0006--ten-choice-exocentric ok=False terminal=step_error             turns=11 calls=12 131.8s | SR so far 0% (0/6)
+13:26:58 | [7/10|27/60] ten_choice_exocentric  ep=ed-ten-0007--ten-choice-exocentric ok=False terminal=step_error             turns=7  calls=8   80.9s | SR so far 0% (0/7)

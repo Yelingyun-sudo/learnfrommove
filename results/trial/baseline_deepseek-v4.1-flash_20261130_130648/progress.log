@@ -1,0 +1,18 @@
+13:06:48 | ==============================================================================
+13:06:48 | Learn from Move · API-model evaluation
+13:06:48 | model=deepseek-v4.1-flash base_url=https://api.openai-proxy.org/v1 profile=baseline
+13:06:48 | variants=drag limit/variant=2 max_turns=12
+13:06:48 | output=../results/trial/baseline_deepseek-v4.1-flash_20261130_130648
+13:06:48 | ==============================================================================
+13:06:48 | 
+13:06:48 | >>> variant drag_exocentric — 2 episodes (paper ref: 80.0%)
+13:07:26 | [1/2|1/2] drag_exocentric        ep=ed-drag-0001--drag-exocentric ok=True  terminal=first_release_success  turns=10 calls=10  37.5s | SR so far 100% (1/1)
+13:07:51 | [2/2|2/2] drag_exocentric        ep=ed-drag-0002--drag-exocentric ok=True  terminal=first_release_success  turns=7  calls=7   25.7s | SR so far 100% (2/2)
+13:07:51 |     variant summary: SR=100.0% (paper: 80.0%) reasons={'first_release_success': 2}
+13:07:51 | 
+13:07:51 | ==============================================================================
+13:07:51 | FINAL — 2 episodes, overall SR 100.0% (paper ref 17.0%)
+13:07:51 |   drag_exocentric          100.0%  (paper  80.0%)  {'first_release_success': 2}
+13:07:51 |   API usage: 17 calls, 37032 prompt tok, 3022 completion tok
+13:07:51 |   wall time: 1.1 min | summary: ../results/trial/baseline_deepseek-v4.1-flash_20261130_130648/summary.json
+13:07:51 | ==============================================================================

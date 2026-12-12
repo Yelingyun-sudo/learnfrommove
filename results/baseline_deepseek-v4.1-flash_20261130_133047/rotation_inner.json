@@ -1,0 +1,15 @@
+{
+  "episodes": 10,
+  "successes": 0,
+  "success_rate": 0.0,
+  "paper_reference_success_rate": 0.006999999999999999,
+  "infrastructure_errors": 0,
+  "model_protocol_errors": 2,
+  "terminal_reasons": {
+    "model_protocol_error": 2,
+    "first_release_failure": 7,
+    "max_turns": 1
+  },
+  "mean_executed_turns": 2.9,
+  "mean_latency_s": 65.12380572361872
+}

@@ -1,0 +1,108 @@
+{
+  "run_dir": "../results/baseline_deepseek-v4.1-flash_20261130_133047",
+  "episodes": 60,
+  "successes": 6,
+  "success_rate": 0.1,
+  "paper_reference_overall": 17.0,
+  "variants": {
+    "drag_egocentric": {
+      "episodes": 10,
+      "successes": 0,
+      "success_rate": 0.0,
+      "paper_reference": 0.0,
+      "model_protocol_errors": 5,
+      "infrastructure_errors": 0,
+      "terminal_reasons": {
+        "first_release_failure": 5,
+        "model_protocol_error": 5
+      },
+      "mean_executed_turns": 0.6,
+      "mean_latency_s": 6.863842991716228
+    },
+    "drag_exocentric": {
+      "episodes": 10,
+      "successes": 3,
+      "success_rate": 0.3,
+      "paper_reference": 80.0,
+      "model_protocol_errors": 0,
+      "infrastructure_errors": 0,
+      "terminal_reasons": {
+        "first_release_failure": 7,
+        "first_release_success": 3
+      },
+      "mean_executed_turns": 1.0,
+      "mean_latency_s": 3.9695862140273674
+    },
+    "rotation_inner": {
+      "episodes": 10,
+      "successes": 0,
+      "success_rate": 0.0,
+      "paper_reference": 0.7,
+      "model_protocol_errors": 2,
+      "infrastructure_errors": 0,
+      "terminal_reasons": {
+        "model_protocol_error": 2,
+        "first_release_failure": 7,
+        "max_turns": 1
+      },
+      "mean_executed_turns": 2.9,
+      "mean_latency_s": 65.12380572361872
+    },
+    "rotation_outer": {
+      "episodes": 10,
+      "successes": 0,
+      "success_rate": 0.0,
+      "paper_reference": 0.7,
+      "model_protocol_errors": 2,
+      "infrastructure_errors": 0,
+      "terminal_reasons": {
+        "model_protocol_error": 2,
+        "first_release_failure": 8
+      },
+      "mean_executed_turns": 2.7,
+      "mean_latency_s": 58.746058840909974
+    },
+    "ten_choice_egocentric": {
+      "episodes": 10,
+      "successes": 0,
+      "success_rate": 0.0,
+      "paper_reference": 1.3,
+      "model_protocol_errors": 4,
+      "infrastructure_errors": 0,
+      "terminal_reasons": {
+        "first_release_failure": 6,
+        "model_protocol_error": 4
+      },
+      "mean_executed_turns": 3.0,
+      "mean_latency_s": 32.61856967068743
+    },
+    "ten_choice_exocentric": {
+      "episodes": 10,
+      "successes": 3,
+      "success_rate": 0.3,
+      "paper_reference": 19.3,
+      "model_protocol_errors": 2,
+      "infrastructure_errors": 0,
+      "terminal_reasons": {
+        "max_turns": 2,
+        "first_release_success": 3,
+        "model_protocol_error": 2,
+        "first_release_failure": 3
+      },
+      "mean_executed_turns": 5.9,
+      "mean_latency_s": 61.059323970461264
+    }
+  },
+  "api_usage": {
+    "chat_calls": 176,
+    "prompt_tokens": 322248,
+    "completion_tokens": 49646
+  },
+  "data_layout": {
+    "records": "<run>/<variant>/records/<episode>.json  — episode-level outcome",
+    "trace": "<run>/<variant>/cases/<ep>/trace.jsonl — per-step action + observation",
+    "audit": "<run>/<variant>/cases/<ep>/audit.jsonl — per-step hidden ground truth",
+    "frames": "<run>/<variant>/cases/<ep>/frames/**.png — per-step screenshots",
+    "calls": "<run>/<variant>/cases/<ep>/model_calls/call_*.json — full prompt/reply/think/usage"
+  }
+}
